@@ -1,0 +1,6 @@
+{
+  "name": "Luz e Fé",
+  "description": "Liturgia Diária, Santo do Dia, Orações e Santo Terço com reflexões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,5 +1,45 @@
-node_modules
-dist
+```
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/app/src/main/java/com/luzefe/luz_e_fe/MainActivity.java
+*.jks
+*.keystore
+
+# iOS
+ios/Flutter/App.framework
+ios/Flutter/flutter_assets
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Podfile.lock
+
+# Web
+build/web/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment variables
 .env
 .env.local
-*.log
+*.env*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

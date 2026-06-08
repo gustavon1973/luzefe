@@ -1,0 +1,42 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.idea/
+.vscode/
+build/
+*.iml
+.gradle/
+local.properties
+
+# Flutter/Dart specific
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/pubspec.lock
+
+# Coverage
+coverage/
+
+# iOS
+**/ios/**/DerivedData/
+**/ios/**/Pods/
+
+# Android
+**/android/**/.gradle/
+**/android/**/local.properties
+**/android/**/app/release/
+**/android/**/app/debug/
+**/android/**/app/build/
+**/android/**/build/
+
+# Environment
+.env
+.env.*
